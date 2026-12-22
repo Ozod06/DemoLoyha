@@ -1,0 +1,35 @@
+body {
+background-color: #eeeeee;
+}
+header {
+background-color: blue;
+color: white;
+padding: 15px;
+display: flex;
+justify-content: space-between;
+}
+.layout {
+display: grid;
+grid-template-columns: 200px 1fr;
+gap: 15px;
+margin-top: 15px;
+}
+
+aside {
+background-color: white;
+padding: 15px;
+}
+main {
+background-color: white;
+padding: 15px;
+}
+.courses {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 10px;
+}
+.card {
+background-color: lightblue;
+padding: 30px;
+text-align: center;
+}
